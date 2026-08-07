@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ffffff;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.container{
+    width:700px;
+    background:#fff;
+    border: 1px solid #0a0a0a;
+}
+
+
+
+header{
+    height:175px;
+    background:#5b8d90;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+h1{
+    text-align:center;
+    margin-top:20px;
+    margin-bottom:20px;
+    margin-left:99px;
+    height:50px;
+    margin-right:203px;
+}
+
+.logo{
+    position:absolute;
+    left:15px;
+    top:15px;
+    width:50px;
+    height:50px;
+}
+
+header h1{
+    color:white;
+    font-size:55px;
+    font-weight:300;
+}
+
+.notificacao{
+    position:absolute;
+    top:18px;
+    right:22px;
+    font-size:30px;
+}
+
+.pesquisa{
+    display:flex;
+    justify-content:center;
+    margin:35px 0;
+}
+
+.pesquisa input{
+    width:460px;
+    height:50px;
+    border:none;
+    background:#dff2f7;
+    outline:none;
+    padding:10px;
+}
+
+.pesquisa button{
+    width:55px;
+    border:none;
+    background:#ef9000;
+    font-size:25px;
+    cursor:pointer;
+}
+
+
+
+.cards{
+    display:flex;
+    justify-content:space-around;
+    margin-bottom:25px;
+}
+
+.card{
+    width:200px;
+    background:#5b8d90;
+    padding:8px;
+}
+
+.card h2{
+    background:#bdebf3;
+    padding:10px;
+    font-size:22px;
+    font-weight:normal;
+    margin-bottom:18px;
+}
+
+.item{
+    background:white;
+    padding:8px;
+    margin-bottom:28px;
+    font-size:15px;
+}
+
+footer{
+    background:#5b8d90;
+    height:75px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    font-size:32px;
+}
+
+img{
+    width:30px;
+    height:30px;
+}
+.sino{
+    width:60px;
+    height:50px;
+    margin-bottom:100px;
+    margin-left:5px;
+}   
+
+img.lupa{
+    width:30px;
+    height:30px;
+    margin-left:10px;
+
+}
